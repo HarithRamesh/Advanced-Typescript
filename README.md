@@ -1,0 +1,1 @@
+Documenting advanced typescript learning
